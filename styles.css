@@ -1,0 +1,33 @@
+input:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 2px;
+}
+.required:before {
+    color: red;
+}
+.required:after {
+    color:black;
+}
+
+.message {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-top: .85px;
+}
+
+.error {
+    color: #991b1b
+}
+
+.invalid{
+    border: 2px solid #991b1b
+}
+
+form.submitted input:invalid {
+    border: 2px solid #991b1b
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

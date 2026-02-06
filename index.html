@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Signup Form</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+<body>
+
+    <header>
+        <p class="site-title">Week 2: Signup Form</p>
+    </header>
+
+<main id="main">
+    <h1>Personal Information</h1>
+
+    <section aria-labelledby="signup-title">
+        <h2 id="signup-title">Signup Form</h2>
+
+        <form id="signupForm" novalidate>
+            <fieldset>
+                <legend>Enter Your Information</legend>
+
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" required minlength="2" aria-describedby="nameMsg"/>
+                    <p id="nameMsg" class="message">Input must be 2 characters</p>
+                    <p id="nameError"></p>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required aria-describedby=" emailMsg"/>
+                    <p id="emailMsg" class="message">Input must be a valid email address</p>
+                    <p id="emailError"></p>
+                </div>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password" required minlength="5"  aria-describedby="pswdMsg"/>
+                    <p id="pswdMsg" class="message">Input must be at least 5 characters</p>
+                    <p id="passwordError"></p>
+                </div>
+                <div class="field">
+                    <span>Gender</span>
+                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                    <label><input type="radio" name="gender" value="Other" required> Other</label>
+                </div>
+            </fieldset>
+
+            <button type="submit">Sign Up</button>
+            <p id="form-message" role="status" class="form-message"></p>
+        </form>
+    </section>
+</main>
+    
+    <footer>
+        <small>Ramiz Hameed COMP324 Spring '26</small>
+    </footer>
+    <script src="app.js"></script>
+    </body>
+</html>
